@@ -45,7 +45,7 @@ it as a header instead of using OAuth:
     "plugkit": {
       "type": "streamableHttp",
       "url": "https://api.plugkit.co/mcp",
-      "headers": { "Authorization": "Bearer ${PLUGKIT_API_KEY}" }
+      "headers": { "Authorization": "Bearer sk_your_key" }
     }
   }
 }
