@@ -1,0 +1,30 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "co.plugkit/mcp",
+  "title": "PlugKit",
+  "description": "Let AI agents publish, reply to messages and comments, and read analytics on your social accounts.",
+  "version": "1.0.0",
+  "websiteUrl": "https://plugkit.co",
+  "repository": {
+    "url": "https://github.com/plugkitco/plugkit-docs",
+    "source": "github"
+  },
+  "icons": [
+    {
+      "src": "https://www.plugkit.co/brand/plugkit-tile-1024.png",
+      "mimeType": "image/png",
+      "sizes": ["1024x1024"]
+    },
+    {
+      "src": "https://www.plugkit.co/brand/plugkit-mark.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": ["any"]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.plugkit.co/mcp"
+    }
+  ]
+}

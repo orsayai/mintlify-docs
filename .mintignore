@@ -5,3 +5,8 @@
 # Draft content
 drafts/
 *.draft.mdx
+
+# Directory listing kit, agent skill and extension context (not doc pages)
+listing/
+skills/
+GEMINI.md
