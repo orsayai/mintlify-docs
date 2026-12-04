@@ -1,0 +1,11 @@
+{
+  "name": "plugkit",
+  "version": "1.0.0",
+  "description": "Let AI agents publish, reply to messages and comments, and read analytics on your social accounts.",
+  "contextFileName": "GEMINI.md",
+  "mcpServers": {
+    "plugkit": {
+      "httpUrl": "https://api.plugkit.co/mcp"
+    }
+  }
+}
