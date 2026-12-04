@@ -23,7 +23,7 @@ Raw files for forms that ask for a URL:
 | Support | contact@plugkit.co |
 | Privacy policy | https://plugkit.co/privacy |
 | Terms | https://plugkit.co/terms |
-| Pricing | Paid: Creator $49/month, Pro $97/month. 7-day free trial (card required). |
+| Pricing | Paid: Creator $49/month, Pro $97/month. 7-day free trial (card required). https://www.plugkit.co/pricing.md |
 | License of this repo | MIT (documentation and listing files only; the server is a hosted service) |
 
 ## Logo
